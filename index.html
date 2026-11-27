@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología y Medio Ambiente</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+}
+
+nav{
+    background:#0d6efd;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:2.2rem;
+    color:#0d6efd;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#198754;
+    margin-bottom:10px;
+}
+
+.beneficios{
+    background:#198754;
+    color:white;
+    border-radius:20px;
+    padding:40px;
+}
+
+.beneficios ul{
+    margin-top:20px;
+    padding-left:25px;
+}
+
+.beneficios li{
+    margin-bottom:15px;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>TECNOLOGÍA VERDE</h1>
+        <p>
+        Innovación para mejorar nuestra calidad de vida y reducir el impacto ambiental.
+        Las tecnologías modernas son herramientas clave para construir un futuro sostenible.
+        </p>
+    </div>
+</header>
+
+<nav>
+    <a href="#uso">Uso Diario</a>
+    <a href="#contaminacion">Reducir Contaminación</a>
+    <a href="#beneficios">Beneficios</a>
+</nav>
+
+<section id="uso">
+    <h2 class="titulo">Uso de la Tecnología en la Vida Cotidiana</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+            <div class="card-content">
+                <h3>Educación Digital</h3>
+                <p>
+                    Plataformas educativas, bibliotecas virtuales y clases en línea
+                    permiten aprender desde cualquier lugar del mundo.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3">
+            <div class="card-content">
+                <h3>Pagos Electrónicos</h3>
+                <p>
+                    Las aplicaciones bancarias reducen el uso de papel y facilitan
+                    transacciones seguras y rápidas.
+                </p>
+            </div>
+         </div>
+
+         <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+            <div class="card-content">
+                <h3>Hogares Inteligentes</h3>
+                <p>
+                    Sensores y dispositivos inteligentes optimizan el consumo
+                    de energía y agua.
+                </p>
+            </div>
+         </div>
+
+    </div>
+</section>
+
+<section id="contaminacion">
+    <h2 class="titulo">¿Cómo Ayuda la Tecnología a Reducir la Contaminación?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e">
+            <div class="card-content">
+                <h3>Energías Renovables</h3>
+                <p>
+                    Los paneles solares y aerogeneradores generan electricidad
+                    limpia reduciendo emisiones de CO₂.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+            <div class="card-content">
+                <h3>Ciudades Inteligentes</h3>
+                <p>
+                    Sensores conectados permiten controlar tráfico, residuos
+                    y alumbrado público para disminuir el consumo energético.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+            <div class="card-content">
+                <h3>Movilidad Sostenible</h3>
+                <p>
+                    Vehículos eléctricos y aplicaciones de transporte compartido
+                    reducen la contaminación urbana.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="beneficios">
+
+<div class="beneficios">
+    <h2>Acciones Tecnológicas que Podemos Implementar</h2>
+
+    <ul>
+        <li>✅ Utilizar documentos digitales para disminuir el consumo de papel.</li>
+        <li>✅ Apagar dispositivos cuando no se usen.</li>
+        <li>✅ Emplear focos LED inteligentes de bajo consumo.</li>
+        <li>✅ Aprovechar aplicaciones para compartir transporte.</li>
+        <li>✅ Instalar paneles solares cuando sea posible.</li>
+        <li>✅ Reciclar equipos electrónicos correctamente.</li>
+        <li>✅ Utilizar videoconferencias para reducir desplazamientos.</li>
+    </ul>
+</div>
+
+</section>
+
+<footer>
+    <h3>Tecnología y Medio Ambiente</h3>
+    <p>Innovación responsable para un planeta más limpio 🌎</p>
+</footer>
+
+</body>
+</html>
